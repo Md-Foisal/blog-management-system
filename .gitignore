@@ -1,0 +1,47 @@
+# Dependencies
+/node_modules
+/vendor
+
+# Build outputs
+/dist
+/build
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Laravel specific
+/backend/storage/*.key
+/backend/.phpunit.result.cache
+/backend/storage/framework/cache/*
+/backend/storage/framework/sessions/*
+/backend/storage/framework/views/*
+/backend/storage/logs/*
+!/backend/storage/framework/cache/.gitignore
+!/backend/storage/framework/sessions/.gitignore
+!/backend/storage/framework/views/.gitignore
+!/backend/storage/logs/.gitignore
+
+# Database
+*.sqlite
+*.db
+
+# Frontend
+/frontend/node_modules
+/frontend/dist
+
+
+
